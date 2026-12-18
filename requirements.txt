@@ -1,0 +1,15 @@
+feedparser
+requests
+beautifulsoup4
+scipy
+trafilatura
+groq
+edge-tts
+duckduckgo-search
+folium
+streamlit
+streamlit-folium
+supabase
+cryptography
+sentence-transformers
+chromadb
